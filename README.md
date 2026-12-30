@@ -20,7 +20,6 @@ I build **full-stack software and production-minded AI systems** — from real-t
 - **Education:** B.Tech in Computer Science (AIML), SRM Institute of Science and Technology (`2024 – 2028`)
 - **Focus Areas:** Full-Stack Engineering, LLM Applications, AI Agents, RAG, Cloud & DevOps
 - **Open Source:** Contributor to [FOSSASIA / susi_server](https://github.com/fossasia/susi_server) (auth validation, API docs, CI/CD)
-- **Recognition:** Top 50 Teams — Smart India Hackathon 2025 · 150+ LeetCode problems solved
 - **Reach me:** [joshwamerwin81@gmail.com](mailto:joshwamerwin81@gmail.com)
 
 ---
