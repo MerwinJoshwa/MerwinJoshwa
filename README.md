@@ -1,6 +1,6 @@
-<!-- Header Banner (Tokyo Night) -->
+<!-- Header Banner (Tokyo Night, self-hosted SVG) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=200&section=header&text=Merwin%20Joshwa&fontSize=56&fontColor=c0caf5&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%26%20GenAI%20Builder&descSize=20&descAlignY=62&descColor=a9b1d6&animation=fadeIn" alt="Merwin Joshwa — Software Engineer | AI & GenAI Builder" />
+  <img width="100%" src="./assets/header.svg" alt="Merwin Joshwa — Software Engineer | AI &amp; GenAI Builder" />
 </div>
 
 <p align="center">
@@ -86,13 +86,12 @@ I build **full-stack software and production-minded AI systems** — from real-t
 
 ---
 
-## Open Source &amp; Highlights
+## Open Source
 
-| Area | Details |
-| :--- | :--- |
-| **FOSSASIA (`susi_server`)** | [PR #1483](https://github.com/fossasia/susi_server/pull/1483) Auth signup validation &amp; reCAPTCHA · [PR #1484](https://github.com/fossasia/susi_server/pull/1484) Local-first API docs refactor · [PR #1485](https://github.com/fossasia/susi_server/pull/1485) CI/CD workflow reliability |
-| **Job Simulation** | **Commonwealth Bank (Forage, Dec 2026)** — Extended .NET (C#, MongoDB) + React/Redux/TS stack, Swagger verification &amp; xUnit tests |
-| **Certifications** | **AWS AI Practitioner** · **Red Hat DO188** (Podman &amp; OpenShift) · **NPTEL** (Java, DBMS) · **Celonis** Process Mining Rising Star |
+**[FOSSASIA / susi_server](https://github.com/fossasia/susi_server)**
+- [PR #1483](https://github.com/fossasia/susi_server/pull/1483) — Improved backend auth signup validation and reCAPTCHA handling
+- [PR #1484](https://github.com/fossasia/susi_server/pull/1484) — Refactored API docs to reduce external dependencies and improve local dev consistency
+- [PR #1485](https://github.com/fossasia/susi_server/pull/1485) — Optimized CI/CD deployment workflows and deployment script reliability
 
 ---
 
@@ -168,7 +167,7 @@ I build **full-stack software and production-minded AI systems** — from real-t
   <img width="68%" src="https://streak-stats.demolab.com/?user=MerwinJoshwa&theme=tokyo-night&hide_border=true&background=1a1b26&stroke=292e42&ring=7aa2f7&fire=bb9af7&currStreakLabel=7aa2f7" alt="MerwinJoshwa GitHub Streak" />
 </div>
 
-<!-- Footer Banner -->
+<!-- Footer Banner (self-hosted SVG) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b26&height=100&section=footer" alt="Footer wave" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer wave" />
 </div>

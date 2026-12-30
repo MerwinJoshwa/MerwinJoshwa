@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Merwin Joshwa — Software Engineer | AI &amp; GenAI Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16161e"/>
+      <stop offset="55%" stop-color="#1a1b26"/>
+      <stop offset="100%" stop-color="#24283b"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff"/>
+      <stop offset="50%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1a1b26" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1a1b26" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#565f89" fill-opacity="0.25"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="220" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .fade {
+      animation: fadeIn 1s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+    .tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect x="0" y="0" width="900" height="220" fill="url(#bg)"/>
+    <rect x="0" y="0" width="900" height="220" fill="url(#dots)"/>
+    <rect x="0" y="0" width="900" height="220" fill="url(#glowLeft)"/>
+    <rect x="0" y="0" width="900" height="220" fill="url(#glowRight)"/>
+
+    <!-- Top accent strip -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#accent)"/>
+
+    <!-- Animated ambient waves along bottom -->
+    <path fill="url(#waveGrad1)" d="M0 165 Q 225 130 450 165 T 900 155 L 900 220 L 0 220 Z">
+      <animate
+        attributeName="d"
+        dur="12s"
+        repeatCount="indefinite"
+        values="
+          M0 165 Q 225 130 450 165 T 900 155 L 900 220 L 0 220 Z;
+          M0 158 Q 225 186 450 155 T 900 172 L 900 220 L 0 220 Z;
+          M0 170 Q 225 138 450 172 T 900 148 L 900 220 L 0 220 Z;
+          M0 165 Q 225 130 450 165 T 900 155 L 900 220 L 0 220 Z
+        "/>
+    </path>
+
+    <path fill="url(#waveGrad2)" d="M0 182 Q 225 205 450 178 T 900 185 L 900 220 L 0 220 Z">
+      <animate
+        attributeName="d"
+        dur="16s"
+        repeatCount="indefinite"
+        values="
+          M0 182 Q 225 205 450 178 T 900 185 L 900 220 L 0 220 Z;
+          M0 190 Q 225 162 450 188 T 900 172 L 900 220 L 0 220 Z;
+          M0 176 Q 225 198 450 172 T 900 190 L 900 220 L 0 220 Z;
+          M0 182 Q 225 205 450 178 T 900 185 L 900 220 L 0 220 Z
+        "/>
+    </path>
+
+    <!-- Corner minimal decorative terminal indicator -->
+    <g transform="translate(26, 22)" opacity="0.85">
+      <circle cx="0" cy="0" r="4.5" fill="#f7768e"/>
+      <circle cx="15" cy="0" r="4.5" fill="#e0af68"/>
+      <circle cx="30" cy="0" r="4.5" fill="#9ece6a"/>
+    </g>
+
+    <!-- Header Copy -->
+    <g class="fade" text-anchor="middle">
+      <text x="450" y="84" class="title" fill="url(#accent)">Merwin Joshwa</text>
+      <text x="450" y="116" class="subtitle" fill="#c0caf5">Software Engineer  ·  AI &amp; GenAI Builder</text>
+      <rect x="370" y="132" width="160" height="2" rx="1" fill="url(#accent)" opacity="0.8"/>
+      <text x="450" y="154" class="tag" fill="#a9b1d6">FULL-STACK  ·  LLM SYSTEMS  ·  AI AGENTS  ·  CLOUD</text>
+    </g>
+  </g>
+
+  <!-- Subtle crisp border -->
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="16" ry="16" fill="none" stroke="#3b4261" stroke-width="1.5"/>
+</svg>
